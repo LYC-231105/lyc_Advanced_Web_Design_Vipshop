@@ -75,11 +75,22 @@ python -m http.server 8080
 
 > 直接用 `file://` 打开时，浏览器会拦截 `fetch`，页面回退到 `js/liang-mock.js` 内嵌快照。
 
-## 部署到 GitHub Pages
+## 部署状态（GitHub Pages）
 
-1. 仓库 **Settings → Pages**；
-2. **Source** 选 `Deploy from a branch`；
-3. **Branch** 选 `main`，目录选 `/(root)`，点 **Save**；
-4. 等 1 分钟左右，页面顶部会显示站点地址（即上面的在线预览地址）。
+仓库 **Settings → Pages** 已配置为：
+
+| 项 | 值 |
+| --- | --- |
+| Source | Deploy from a branch |
+| Branch | `gh-pages` |
+| Folder | `/(root)` |
+| 站点地址 | https://lyc-231105.github.io/lyc_Advanced_Web_Design_Vipshop/ |
+
+`main` 保存源码，`gh-pages` 是发布镜像（内容相同）。改完代码后同步推送两个分支即可更新线上站点：
+
+```bash
+git push origin main
+git push origin main:gh-pages   # 触发 Pages 重新构建
+```
 
 仓库根目录已放置 `.nojekyll`，关闭 Jekyll 处理，保证 `js/`、`data/` 等目录原样发布。
