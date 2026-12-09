@@ -1,0 +1,27 @@
+/* 姓名：梁钰承（lyc） | 学号：24001010817 | 维护日期：2026-12-07 | 模型：GPT-6（Codex） */
+:root{--liang-ink:#33262f;--liang-pink:#ac1457;--liang-line:#eadce4;color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#f6f2f4;color:var(--liang-ink);font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}.liang-review{max-width:440px;min-height:100vh;margin:auto;background:#fffbfd;padding:16px 18px 44px}header,.liang-actions,.liang-product,.liang-history-row{display:flex;align-items:center;gap:8px}header{justify-content:space-between;border-bottom:1px solid var(--liang-line);padding:0 0 10px}a{color:var(--liang-pink);text-decoration:none}h1{margin:22px 0 2px;font-size:28px}h2{font-size:18px;margin:0 0 10px}.liang-lead,small{color:#735f6a}.liang-lead{margin:0 0 16px}form,article,#liangHistory{background:white;border:1px solid var(--liang-line);border-radius:15px;padding:16px;margin-bottom:14px}label{display:block;font-weight:650;margin-bottom:6px}.liang-product{margin-bottom:14px}.liang-product img{border-radius:9px;object-fit:contain;background:#faf6f8}select,textarea,input{border:1px solid #cbbbc5;border-radius:8px;padding:9px;background:white;font:inherit;color:inherit;width:100%;min-width:0}textarea{resize:vertical;display:block}.liang-actions{flex-wrap:wrap;margin:7px 0}.liang-actions button,.liang-history-row button{font-size:13px}button{border:1px solid var(--liang-line);background:#fff6fa;border-radius:8px;padding:6px 10px;color:var(--liang-pink);cursor:pointer;font:inherit}button:disabled{opacity:.55}.liang-primary{margin-top:4px;width:100%;font-weight:650;background:var(--liang-pink);color:white;padding:9px}.liang-history-row{padding:7px 0;border-top:1px solid var(--liang-line)}.liang-history-row button:first-child{flex:1;text-align:left;overflow-wrap:anywhere}.liang-user{margin:0 0 10px 16px;padding:8px 12px;background:#faeaf2;border-radius:10px;text-align:right}.liang-result{border-left:3px solid var(--liang-pink);padding-left:10px}.liang-result p{margin:5px 0}.liang-result strong{font-size:18px}.liang-review pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#f9f5f7;padding:8px}article{overflow-wrap:anywhere}summary{color:var(--liang-pink);cursor:pointer}#liangStatus:empty{display:none}#liangLocal{display:block;margin:8px 0}[hidden]{display:none!important}
+
+/* lyc_0817 · 2026-11-30 18:05:00 · Claude Opus 5.5 · 导购标签与聊天气泡样式 —— Flexbox 自适应 420px 移动容器。 */
+.liang-card{background:white;border:1px solid var(--liang-line);border-radius:15px;padding:16px;margin-bottom:14px}
+.liang-card .liang-product{margin-bottom:0}
+.liang-tabs{display:flex;gap:8px;margin-bottom:14px}
+.liang-tabs button{flex:1;padding:9px 10px;border-radius:10px;font-weight:600;background:#fff6fa;color:var(--liang-pink);border:1px solid var(--liang-line)}
+.liang-tabs button.liang-tab-active{background:var(--liang-pink);color:white;border-color:var(--liang-pink)}
+.liang-chat-card{padding:14px}
+.liang-chat-log{display:flex;flex-direction:column;gap:10px;max-height:380px;overflow-y:auto;padding:4px 2px 10px;margin-bottom:10px;border-bottom:1px solid var(--liang-line)}
+.liang-chat-log .liang-user{margin:0 0 0 36px;align-self:flex-end}
+.liang-chat-empty{display:block;text-align:center;padding:18px 8px}
+.liang-bot{background:#fffbfd;border:1px solid var(--liang-line);border-radius:12px;padding:10px 12px;margin:0 18px 0 0;align-self:stretch}
+.liang-bot-answer p{margin:4px 0}
+.liang-bot-answer pre{margin:6px 0}
+.liang-think{margin-bottom:8px;padding-left:10px;border-left:2px solid #d5c6cf;color:#735f6a;font-size:12px}
+.liang-think summary{color:#735f6a;font-size:12px;font-weight:600}
+.liang-think-body{margin-top:4px;white-space:pre-wrap;overflow-wrap:anywhere;max-height:220px;overflow-y:auto;line-height:1.5}
+.liang-stopped{color:#8c7480;font-size:12px;margin-left:4px}
+.liang-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.liang-chips button{font-size:12px;padding:5px 9px;border-radius:999px}
+.liang-chat-form{border:none;padding:0;margin:0;background:transparent}
+.liang-chat-actions{margin:8px 0 0}
+.liang-chat-actions .liang-primary{flex:1;width:auto;margin-top:0}
+#liangAskStatus:empty{display:none}
+#liangAskStatus{margin:8px 0 0;font-size:13px;color:#735f6a}
